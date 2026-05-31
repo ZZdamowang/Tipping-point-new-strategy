@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+statsmodels
+torch
+matplotlib
+openpyxl
+
